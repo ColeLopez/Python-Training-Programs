@@ -28,10 +28,10 @@ This project demonstrates structured program design, difficulty configuration, u
 
 ## 📂 Project Structure
 NumberGuessingGame/
-│
-├── main.py
-├── high_scores.txt
-└── README.md
+- │
+- ├── main.py
+- ├── high_scores.txt
+- └── README.md
 
 ## 📚 Concepts Practiced
 
